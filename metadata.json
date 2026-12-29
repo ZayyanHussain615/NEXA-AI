@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI — Your Personal Assistant",
+  "description": "A personal AI assistant powered by Gemini with live web search grounding, research mode, image and document understanding, coding help, voice interaction, and persistent chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
